@@ -1,3 +1,36 @@
-### Roadmap
+# Roadmap
 
- TODO
+## Rules
+
+  * [x] Useless assignments
+  * [x] Unused arguments
+  * [ ] Shadowed argument
+  * [ ] Shadowing outer variable
+  * [ ] Duplicated method
+  * [ ] Unneeded private method
+  * [ ] Dead code
+  * [ ] Redundant `.with_index`, `.with_object`, `each_with_index`, `each_with_object`
+  * [ ] Expression in a void context
+  * [ ] ...
+
+## Integrations
+
+  * [x] Emacs [ameba.el](https://github.com/veelenga/ameba.el)
+  * [x] SublimeText [SublimeLinter-contrib-ameba](https://github.com/epergo/SublimeLinter-contrib-ameba)
+  * [ ] Atom [atom-linter-ameba](https://github.com/crystal-lang-tools/atom-linter-ameba)
+  * [ ] Vim
+    * [x] [vim-crystal](https://github.com/rhysd/vim-crystal) via [Syntastic](https://github.com/vim-syntastic/syntastic)
+    * [ ] via [Ale](https://github.com/w0rp/ale)
+
+  * [ ] [Scry](https://github.com/crystal-lang-tools/scry) / [lsp](https://github.com/crystal-lang-tools/lsp). See [#37](https://github.com/veelenga/ameba/issues/37)
+  * [ ] [Code Climate](https://codeclimate.com/)
+
+
+## Changes / additions / improvements
+
+  * [ ] Show end location of the error (`node.end_location`)
+  * [ ] Add an option to display affected code in `DotFormatter`
+  * [ ] Add severity `error`/`warning`/`refactoring` etc.
+  * [ ] Rename `Error` and `source.errors` to the entity that fits better (i.e. `Issue`)
+  * [ ] Use namespaces for rules, i.e. `Lint`, `Style` etc.
+  * [ ] ...
