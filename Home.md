@@ -8,6 +8,7 @@
   * [ ] Shadowing outer variable
   * [ ] Duplicated method
   * [ ] Unneeded private method
+  * [ ] Crystal tool format [#40](https://github.com/veelenga/ameba/issues/40)
   * [ ] Dead code
   * [ ] Redundant `.with_index`, `.with_object`, `each_with_index`, `each_with_object`
   * [ ] Expression in a void context
@@ -33,4 +34,5 @@
   * [ ] Add severity `error`/`warning`/`refactoring` etc.
   * [ ] Rename `Error` and `source.errors` to the entity that fits better (i.e. `Issue`, `source.issues`)
   * [ ] Use namespaces for rules, i.e. `Lint`, `Style` etc.
+  * [ ] Autocorrect issues [#34](https://github.com/veelenga/ameba/issues/34)
   * [ ] ...
