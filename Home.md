@@ -14,6 +14,16 @@
   * [ ] Expression in a void context
   * [ ] ...
 
+## Changes / additions / improvements
+
+  * [ ] Show end location of the error (`node.end_location`)
+  * [ ] Add an option to display affected code in `DotFormatter`
+  * [ ] Add severity `error`/`warning`/`refactoring` etc.
+  * [ ] Rename `Error` and `source.errors` to the entity that fits better (i.e. `Issue`, `source.issues`)
+  * [ ] Use namespaces for rules, i.e. `Lint`, `Style` etc.
+  * [ ] Autocorrect issues [#34](https://github.com/veelenga/ameba/issues/34)
+  * [ ] ...
+
 ## Integrations
 
   * [x] Emacs [ameba.el](https://github.com/veelenga/ameba.el)
@@ -26,13 +36,7 @@
   * [ ] [Scry](https://github.com/crystal-lang-tools/scry) / [lsp](https://github.com/crystal-lang-tools/lsp). See [#37](https://github.com/veelenga/ameba/issues/37)
   * [ ] [Code Climate](https://codeclimate.com/)
 
+## Extensions
 
-## Changes / additions / improvements
+Would be really cool to make ameba more extensible. Let's say if someone would need the linting of `config/*.yml` or `*.ecr` files, he would just create a third-party project, register its own "rules" through Ameba's interface and use it together with the main "engine".
 
-  * [ ] Show end location of the error (`node.end_location`)
-  * [ ] Add an option to display affected code in `DotFormatter`
-  * [ ] Add severity `error`/`warning`/`refactoring` etc.
-  * [ ] Rename `Error` and `source.errors` to the entity that fits better (i.e. `Issue`, `source.issues`)
-  * [ ] Use namespaces for rules, i.e. `Lint`, `Style` etc.
-  * [ ] Autocorrect issues [#34](https://github.com/veelenga/ameba/issues/34)
-  * [ ] ...
