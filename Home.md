@@ -4,8 +4,8 @@
 
   * [x] Useless assignments
   * [x] Unused arguments
-  * [ ] Shadowed argument
-  * [ ] Shadowing outer variable
+  * [x] Shadowed argument
+  * [x] Shadowing outer variable
   * [ ] Duplicated method
   * [ ] Unneeded private method
   * [ ] Crystal tool format [#40](https://github.com/veelenga/ameba/issues/40)
