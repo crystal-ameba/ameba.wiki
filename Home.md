@@ -16,10 +16,10 @@
 
 ## Changes / additions / improvements
 
-  * [ ] Show end location of the error (`node.end_location`)
+  * [x] Show end location of the error (`node.end_location`)
   * [ ] Add an option to display affected code in `DotFormatter`
   * [ ] Add severity `error`/`warning`/`refactoring` etc.
-  * [ ] Rename `Error` and `source.errors` to the entity that fits better (i.e. `Issue`, `source.issues`)
+  * [x] Rename `Error` and `source.errors` to the entity that fits better (i.e. `Issue`, `source.issues`)
   * [ ] Use namespaces for rules, i.e. `Lint`, `Style` etc.
   * [ ] Autocorrect issues [#34](https://github.com/veelenga/ameba/issues/34)
   * [ ] ...
