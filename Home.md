@@ -12,6 +12,8 @@
   * [ ] Dead code
   * [ ] Redundant `.with_index`, `.with_object`, `each_with_index`, `each_with_object`
   * [ ] Expression in a void context
+  * [ ] Unnecessary return
+  * [ ] Unnecessary if-else/return true/false
   * [ ] ...
 
 ## Changes / additions / improvements
