@@ -12,14 +12,14 @@
   * [x] Unreachable code
   * [ ] Redundant `.with_index`, `.with_object`, `each_with_index`, `each_with_object`
   * [ ] Expression in a void context
-  * [ ] Unnecessary return
+  * [x] Unnecessary return
   * [ ] Unnecessary if-else/return true/false
   * [ ] ...
 
 ## Changes / additions / improvements
 
   * [x] Show end location of the error (`node.end_location`)
-  * [ ] Add an option to display affected code in `DotFormatter`
+  * [x] Add an option to display affected code in `DotFormatter`
   * [ ] Add severity `error`/`warning`/`refactoring` etc.
   * [x] Rename `Error` and `source.errors` to the entity that fits better (i.e. `Issue`, `source.issues`)
   * [x] Use namespaces for rules, i.e. `Lint`, `Style` etc.
@@ -38,6 +38,7 @@
 
   * [ ] [Scry](https://github.com/crystal-lang-tools/scry) / [lsp](https://github.com/crystal-lang-tools/lsp). See [#37](https://github.com/veelenga/ameba/issues/37)
   * [ ] [Code Climate](https://codeclimate.com/)
+  * [ ] [Codacy](http://codacy.com) - [codacy-ameba](https://github.com/veelenga/codacy-ameba)
 
 ## Extensions
 
