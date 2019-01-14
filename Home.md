@@ -14,6 +14,7 @@
   * [ ] Expression in a void context
   * [x] Unnecessary return
   * [ ] Unnecessary if-else/return true/false
+  * [ ] OneCharString, [see this discussion](https://github.com/amberframework/amber-router/pull/14#issuecomment-454079619)
   * [ ] ...
 
 ## Changes / additions / improvements
