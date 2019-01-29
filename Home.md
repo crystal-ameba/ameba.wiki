@@ -33,7 +33,7 @@
   * [x] SublimeText [SublimeLinter-contrib-ameba](https://github.com/epergo/SublimeLinter-contrib-ameba)
   * [ ] Atom [atom-linter-ameba](https://github.com/crystal-lang-tools/atom-linter-ameba)
   * [ ] VSCode plugin
-  * [ ] Vim
+  * [x] Vim
     * [x] [vim-crystal](https://github.com/rhysd/vim-crystal) via [Syntastic](https://github.com/vim-syntastic/syntastic)
     * [x] via [Ale](https://github.com/w0rp/ale)
 
