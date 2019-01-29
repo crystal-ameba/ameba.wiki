@@ -35,7 +35,7 @@
   * [ ] VSCode plugin
   * [ ] Vim
     * [x] [vim-crystal](https://github.com/rhysd/vim-crystal) via [Syntastic](https://github.com/vim-syntastic/syntastic)
-    * [ ] via [Ale](https://github.com/w0rp/ale)
+    * [x] via [Ale](https://github.com/w0rp/ale)
 
   * [ ] [Scry](https://github.com/crystal-lang-tools/scry) / [lsp](https://github.com/crystal-lang-tools/lsp). See [#37](https://github.com/veelenga/ameba/issues/37)
   * [ ] [Code Climate](https://codeclimate.com/)
