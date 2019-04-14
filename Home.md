@@ -8,7 +8,6 @@
   * [x] Shadowing outer variable
   * [ ] Duplicated method
   * [ ] Unneeded private method
-  * [ ] Crystal tool format [#40](https://github.com/veelenga/ameba/issues/40)
   * [x] Unreachable code
   * [ ] Redundant `.with_index`, `.with_object`, `each_with_index`, `each_with_object`
   * [ ] Expression in a void context
