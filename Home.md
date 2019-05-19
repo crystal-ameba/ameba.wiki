@@ -13,6 +13,8 @@
   * [ ] Expression in a void context
   * [x] Unnecessary return
   * [ ] Unnecessary if-else/return true/false
+  * [ ] Rules for checking specs
+  * [ ] Security checks https://github.com/veelenga/ameba/issues/79
   * [ ] ...
 
 ## Changes / additions / improvements
@@ -23,6 +25,10 @@
   * [x] Rename `Error` and `source.errors` to the entity that fits better (i.e. `Issue`, `source.issues`)
   * [x] Use namespaces for rules, i.e. `Lint`, `Style` etc.
   * [ ] Autocorrect issues [#34](https://github.com/veelenga/ameba/issues/34)
+  * [ ] Semantic analysis
+  * [ ] Built-in watcher
+  * [ ] Rule property to filter by filetypes/wildcards
+  * [ ] Ameba extensions
   * [ ] ...
 
 ## Integrations
