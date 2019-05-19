@@ -29,6 +29,7 @@
   * [ ] Built-in watcher
   * [ ] Rule property to filter by filetypes/wildcards
   * [ ] Ameba extensions
+  * [ ] Website (better documentation + blog)
   * [ ] ...
 
 ## Integrations
