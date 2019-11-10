@@ -9,7 +9,7 @@
   * [ ] Duplicated method
   * [ ] Unneeded private method
   * [x] Unreachable code
-  * [ ] Redundant `.with_index`, `.with_object`, `each_with_index`, `each_with_object`
+  * [x] Redundant `.with_index`, `.with_object`, `each_with_index`, `each_with_object`
   * [ ] Expression in a void context
   * [x] Unnecessary return
   * [ ] Unnecessary if-else/return true/false
@@ -28,8 +28,8 @@
   * [ ] Semantic analysis
   * [ ] Built-in watcher
   * [ ] Rule property to filter by filetypes/wildcards
-  * [ ] Ameba extensions
-  * [ ] Website (better documentation + blog)
+  * [x] Ameba extensions
+  * [x] Website (better documentation + blog)
   * [ ] ...
 
 ## Integrations
