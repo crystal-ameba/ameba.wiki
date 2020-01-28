@@ -45,6 +45,7 @@
   * [ ] [Scry](https://github.com/crystal-lang-tools/scry) / [lsp](https://github.com/crystal-lang-tools/lsp). See [#37](https://github.com/veelenga/ameba/issues/37)
   * [ ] [Code Climate](https://codeclimate.com/)
   * [x] [Codacy](http://codacy.com). See [codacy-ameba](https://github.com/codacy/codacy-ameba)
+  * [ ] [pronto](https://github.com/prontolabs/pronto)
 
 ## Extensions
 
