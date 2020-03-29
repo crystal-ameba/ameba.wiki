@@ -10,11 +10,12 @@
   * [ ] Unneeded private method
   * [x] Unreachable code
   * [x] Redundant `.with_index`, `.with_object`, `each_with_index`, `each_with_object`
-  * [ ] Expression in a void context
-  * [x] Unnecessary return
+  * [x] Expression in a void context
+  * [x] Unnecessary next/return
   * [ ] Unnecessary if-else/return true/false
   * [ ] Rules for checking specs
   * [ ] Security checks https://github.com/veelenga/ameba/issues/79
+  * [ ] Raise in `finalize`
   * [ ] ...
 
 ## Changes / additions / improvements
