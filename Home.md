@@ -16,6 +16,7 @@
   * [ ] Rules for checking specs
   * [ ] Security checks https://github.com/veelenga/ameba/issues/79
   * [ ] Raise in `finalize`
+  * [ ] excessive allocations, see [comments](https://twitter.com/bararchy/status/1318788541418213376)
   * [ ] ...
 
 ## Changes / additions / improvements
