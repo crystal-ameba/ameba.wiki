@@ -11,4 +11,4 @@
   * https://github.com/crystal-ameba/github-action
 
 - [ ] Ensure the docker image is published
-  * https://hub.docker.com/repository/docker/veelenga/ameba/tags
+  * https://hub.docker.com/r/veelenga/ameba/tags
