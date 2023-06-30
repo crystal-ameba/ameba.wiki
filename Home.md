@@ -38,7 +38,7 @@
 
   * [x] Emacs — [ameba.el](https://github.com/veelenga/ameba.el)
   * [x] SublimeText — [SublimeLinter-contrib-ameba](https://github.com/epergo/SublimeLinter-contrib-ameba)
-  * [ ] Atom — [atom-linter-ameba](https://github.com/crystal-lang-tools/atom-linter-ameba)
+  * [ ] Atom
   * [x] VSCode extension — [vscode-crystal-ameba](https://github.com/veelenga/vscode-crystal-ameba)
   * [x] Vim
     * [x] [vim-crystal](https://github.com/rhysd/vim-crystal) via [Syntastic](https://github.com/vim-syntastic/syntastic)
