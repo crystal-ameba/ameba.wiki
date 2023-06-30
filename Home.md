@@ -14,9 +14,9 @@
   * [x] Unnecessary next/return
   * [ ] Unnecessary if-else/return true/false
   * [ ] Rules for checking specs
-  * [ ] Security checks https://github.com/veelenga/ameba/issues/79
+  * [ ] Security checks [#79](https://github.com/veelenga/ameba/issues/79)
   * [ ] Raise in `finalize`
-  * [ ] excessive allocations, see [comments](https://twitter.com/bararchy/status/1318788541418213376)
+  * [ ] Excessive allocations, see [comments](https://twitter.com/bararchy/status/1318788541418213376) [#385](https://github.com/veelenga/ameba/issues/385)
   * [ ] ...
 
 ## Changes / additions / improvements
@@ -36,16 +36,16 @@
 
 ## Integrations
 
-  * [x] Emacs [ameba.el](https://github.com/veelenga/ameba.el)
-  * [x] SublimeText [SublimeLinter-contrib-ameba](https://github.com/epergo/SublimeLinter-contrib-ameba)
-  * [ ] Atom [atom-linter-ameba](https://github.com/crystal-lang-tools/atom-linter-ameba)
-  * [x] VSCode extension [vscode-crystal-ameba](https://github.com/veelenga/vscode-crystal-ameba)
+  * [x] Emacs — [ameba.el](https://github.com/veelenga/ameba.el)
+  * [x] SublimeText — [SublimeLinter-contrib-ameba](https://github.com/epergo/SublimeLinter-contrib-ameba)
+  * [ ] Atom — [atom-linter-ameba](https://github.com/crystal-lang-tools/atom-linter-ameba)
+  * [x] VSCode extension — [vscode-crystal-ameba](https://github.com/veelenga/vscode-crystal-ameba)
   * [x] Vim
     * [x] [vim-crystal](https://github.com/rhysd/vim-crystal) via [Syntastic](https://github.com/vim-syntastic/syntastic)
     * [x] via [Ale](https://github.com/w0rp/ale)
-  * [ ] [Scry](https://github.com/crystal-lang-tools/scry) / [lsp](https://github.com/crystal-lang-tools/lsp). See [#37](https://github.com/veelenga/ameba/issues/37)
-  * [ ] [Code Climate](https://codeclimate.com/)
-  * [x] [Codacy](http://codacy.com). See [codacy-ameba](https://github.com/codacy/codacy-ameba)
+  * [ ] [Scry](https://github.com/crystal-lang-tools/scry) / [lsp](https://github.com/crystal-lang-tools/lsp) — [#37](https://github.com/veelenga/ameba/issues/37)
+  * [ ] [Code Climate](https://codeclimate.com)
+  * [x] [Codacy](http://codacy.com) — [codacy-ameba](https://github.com/codacy/codacy-ameba)
   * [ ] [pronto](https://github.com/prontolabs/pronto)
 
 ## Extensions
