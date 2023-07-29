@@ -5,7 +5,8 @@
   * https://github.com/crystal-ameba/ameba/releases/
 
 - [ ] Publish ameba version in homebrew formula:
-  * https://github.com/veelenga/homebrew-tap/blob/master/ameba.rb
+  * https://github.com/crystal-ameba/homebrew-ameba
+  * https://github.com/veelenga/homebrew-tap/blob/master/ameba.rb (deprecated)
 
 - [ ] Publish github action
   * https://github.com/crystal-ameba/github-action
