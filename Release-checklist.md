@@ -2,7 +2,7 @@
   * https://github.com/crystal-ameba/ameba/blob/master/shard.yml#L2
 
 - [ ] Create a release tag with release notes in ameba repo
-  * https://github.com/crystal-ameba/ameba/releases/
+  * https://github.com/crystal-ameba/ameba/releases/new
 
 - [ ] Publish ameba version in homebrew formula
   * https://github.com/crystal-ameba/homebrew-ameba
