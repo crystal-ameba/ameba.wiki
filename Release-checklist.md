@@ -12,3 +12,6 @@
 
 - [ ] Ensure the docker image is published
   * https://github.com/crystal-ameba/ameba/pkgs/container/ameba
+
+- [ ] Update `alpine:edge` package
+  * https://pkgs.alpinelinux.org/packages?name=ameba&branch=edge&arch=
