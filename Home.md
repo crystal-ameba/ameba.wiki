@@ -34,6 +34,6 @@
 
 ## Extensions
 
-Would be really cool to make ameba more extensible. Let's say if someone would need the linting of `config/*.yml` or `*.ecr` files, he would just create a third-party project, register its own "rules" through Ameba's interface and use it together with the main "engine".
+Would be really cool to make ameba more extensible. Let's say if someone would need the linting of `config/*.yml`, he would just create a third-party project, register its own "rules" through Ameba's interface and use it together with the main "engine".
 
 So the runner/formatters/config etc. will remain the same and the developer will need to take care of his own "rules".
