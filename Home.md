@@ -20,8 +20,8 @@
 
 ## Integrations
 
-  * [x] Language Server - [ameba-ls](https://github.com/crystal-ameba/ameba-ls)
-  * [x] Zed - [zed-crystal](https://github.com/crystal-lang-tools/zed-crystal)
+  * [x] Language Server — [ameba-ls](https://github.com/crystal-ameba/ameba-ls)
+  * [x] Zed — [zed-crystal](https://github.com/crystal-lang-tools/zed-crystal)
   * [x] VSCode extension — [vscode-crystal-ameba](https://github.com/crystal-ameba/vscode-crystal-ameba)
   * [x] SublimeText — [SublimeLinter-contrib-ameba](https://github.com/epergo/SublimeLinter-contrib-ameba)
   * [x] Vim
