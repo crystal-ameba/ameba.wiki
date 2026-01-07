@@ -25,8 +25,9 @@
   * [x] VSCode extension — [vscode-crystal-ameba](https://github.com/crystal-ameba/vscode-crystal-ameba)
   * [x] SublimeText — [SublimeLinter-contrib-ameba](https://github.com/epergo/SublimeLinter-contrib-ameba)
   * [x] Vim
-    * [x] [vim-crystal](https://github.com/rhysd/vim-crystal) via [Syntastic](https://github.com/vim-syntastic/syntastic)
-    * [x] via [Ale](https://github.com/w0rp/ale)
+    * [x] [vim-crystal](https://github.com/rhysd/vim-crystal)
+      * [x] via [Syntastic](https://github.com/vim-syntastic/syntastic)
+      * [x] via [Ale](https://github.com/w0rp/ale)
   * [x] Emacs — [ameba.el](https://github.com/crystal-ameba/ameba.el)
   * [x] [Codacy](http://codacy.com) — [codacy-ameba](https://github.com/codacy/codacy-ameba)
   * [ ] [pronto](https://github.com/prontolabs/pronto)
