@@ -15,7 +15,6 @@
   * [ ] Semantic analysis
   * [ ] Built-in watcher
   * [x] Ameba extensions
-  * [x] Website (better documentation + blog)
   * [ ] ...
 
 ## Integrations
