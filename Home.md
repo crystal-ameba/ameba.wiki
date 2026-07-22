@@ -2,7 +2,7 @@
 
 ## Rules
 
-  * [ ] Duplicated method [#697](https://github.com/crystal-ameba/ameba/issues/697)
+  * [x] Duplicated method [#697](https://github.com/crystal-ameba/ameba/issues/697)
   * [ ] Unneeded private method
   * [ ] Rules for checking specs
   * [ ] Security checks [#79](https://github.com/crystal-ameba/ameba/issues/79)
