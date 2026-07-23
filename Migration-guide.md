@@ -250,10 +250,10 @@ Ameba now raises an error if a provided file path or glob resolves to no files, 
 
 ```bash
 $ ameba typo.cr
-# Before — silently exited 0, checked nothing
+# Before: silently exited 0, checked nothing
 
 $ ameba typo.cr
-# After — raises an error and exits with status code 1
+# After: raises an error and exits with status code 1
 No files found matching `typo.cr`
 ```
 
