@@ -180,6 +180,18 @@ If you don't override these settings, the defaults handle this automatically.
 
 ## CLI Breaking Changes
 
+### Empty values are being ignored
+
+All flag values that are empty strings are ignored.
+
+```sh
+$ ameba --only ""
+# Before: fails with non-zero exit code
+
+$ ameba --only ""
+# After: ignores the empty value
+```
+
 ### `--fail-level` replaced with `--min-severity`
 
 **PR: [#761](https://github.com/crystal-ameba/ameba/pull/761)**
@@ -202,9 +214,21 @@ Valid values: `convention`, `warning`, `error` (same as before).
 
 **Migration tip:** If you used `--fail-level convention` (the default), you can simply drop the flag — the default behavior is the same. If you used a stricter level, migrate to `--min-severity` and be aware that issues below that threshold will now be completely hidden, not just ignored for exit code purposes.
 
-### `--ignore-config` flag added
+### `--ignore-unmatched-paths` flag added
 
 To opt out of the new "raise on invalid file path" behavior, use the new `--ignore-unmatched-paths` flag (see below).
+
+### `--ignore-config` flag added
+
+In cases where you want to see the results of a rule without any custom configuration.
+
+```sh
+# Before
+ameba --only RuleName
+
+# After
+ameba --ignore-config --only RuleName
+```
 
 ---
 
@@ -267,7 +291,7 @@ Documentation URLs now include the version. If you link to Ameba documentation, 
 
 **PRs: [#678](https://github.com/crystal-ameba/ameba/pull/678), [#802](https://github.com/crystal-ameba/ameba/pull/802)**
 
-**Ameba 1.7 requires Crystal >= 1.19.0.**
+**Ameba 1.7 requires Crystal >= 1.19.0
 
 This is a hard requirement — the compiler will emit an error on older versions.
 
