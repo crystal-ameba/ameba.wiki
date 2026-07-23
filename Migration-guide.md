@@ -8,22 +8,6 @@ Ameba 1.7 is a major release with significant new features, 37 new rules, infras
 
 ---
 
-## Versioned Rules
-
-To lock Ameba ruleset to a specific version, set the `Version` attribute in your `.ameba.yml` configuration:
-
-```yaml
-Version: 1.6.4
-```
-
-Or use the `--up-to-version` flag when running Ameba via CLI:
-
-```sh
-$ ameba --up-to-version 1.6.4
-```
-
----
-
 ## Renamed Rules
 
 ### `Documentation/DocumentationAdmonition` → `Documentation/Admonition`
@@ -291,6 +275,22 @@ Ameba now properly detects the project root directory. Running `ameba` within `/
 **Globs are resolved relative to the project root.** When you pass a path like `ameba /path/to/project`, Ameba finds the nearest `.ameba.yml` file in that project, and uses the directory containing it as the project root.
 
 Relative source paths are normalized.
+
+---
+
+## Versioned Rulesets
+
+To lock Ameba ruleset to a specific version, set the `Version` attribute in your `.ameba.yml` configuration:
+
+```yaml
+Version: 1.6.4
+```
+
+Or use the `--up-to-version` flag when running Ameba via CLI:
+
+```sh
+$ ameba --up-to-version 1.6.4
+```
 
 ---
 
