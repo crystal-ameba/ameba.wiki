@@ -269,7 +269,7 @@ $ ameba --ignore-unmatched-paths typo.cr
 
 **PR: [#588](https://github.com/crystal-ameba/ameba/pull/588)**
 
-Ameba now properly detects the project root directory.
+Ameba now properly detects the project root directory. Running `ameba` within `/path/to/project` directory will result in the same behavior as running `ameba /path/to/project`.
 
 **Globs are resolved relative to the project root.** When you pass a path like `ameba /path/to/project`, Ameba finds the nearest `.ameba.yml` file in that project, and uses the directory containing it as the project root.
 
