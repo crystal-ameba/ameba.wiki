@@ -219,9 +219,9 @@ Valid values: `convention`, `warning`, `error` (same as before).
 
 To opt out of the new "raise on invalid file path" behavior, use the new `--ignore-unmatched-paths` flag (see below).
 
-### `--ignore-config` flag added
+### `--only` and `--except` flags no longer ignore configuration globs/excludes
 
-In cases where you want to see the results of a rule without any custom configuration.
+To opt out of the new behavior, use the new `--ignore-config` flag:
 
 ```sh
 # Before
