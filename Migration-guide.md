@@ -325,7 +325,7 @@ $ crystal build -o bin/ameba lib/ameba/bin/ameba.cr
 
 #### CI Migration
 
-**Recommended:** Use the [Ameba GitHub Action](https://github.com/crystal-ameba/github-action) — typical run is ~10 seconds vs ~1+ minute for local builds.
+**Recommended:** Use the [Ameba GitHub Action](https://github.com/crystal-ameba/github-action) — typical run is ~several seconds vs around a minute for local builds.
 
 Add a `ameba.yml` workflow file:
 
