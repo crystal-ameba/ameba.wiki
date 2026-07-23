@@ -186,7 +186,7 @@ All flag values that are empty strings are ignored.
 
 ```sh
 $ ameba --only ""
-# Before: raises an error and exits with status code 1
+# Before: raises an error and exits with status code 255
 Rule `` does not exist
 
 $ ameba --only ""
@@ -254,7 +254,7 @@ $ ameba typo.cr
 # Before: silently exited 0, checked nothing
 
 $ ameba typo.cr
-# After: raises an error and exits with status code 1
+# After: raises an error and exits with status code 255
 No files found matching `typo.cr`
 ```
 
