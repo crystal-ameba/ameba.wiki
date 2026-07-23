@@ -186,7 +186,8 @@ All flag values that are empty strings are ignored.
 
 ```sh
 $ ameba --only ""
-# Before: fails with non-zero exit code
+# Before: raises an error and exits with status code 1
+Rule `` does not exist
 
 $ ameba --only ""
 # After: ignores the empty value
