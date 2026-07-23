@@ -271,7 +271,7 @@ $ ameba --ignore-unmatched-paths typo.cr
 
 Ameba now properly detects the project root directory.
 
-**Globs are resolved relative to the project root.** When you pass a path like `ameba /path/to/project`, Ameba finds the `.ameba.yml` in that project and uses it.
+**Globs are resolved relative to the project root.** When you pass a path like `ameba /path/to/project`, Ameba finds the nearest `.ameba.yml` file in that project, and uses the directory containing it as the project root.
 
 Relative source paths are normalized.
 
