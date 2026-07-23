@@ -18,8 +18,8 @@ Version: 1.6.4
 
 Or use the `--up-to-version` flag when running Ameba via CLI:
 
-```bash
-ameba --up-to-version 1.6.4
+```sh
+$ ameba --up-to-version 1.6.4
 ```
 
 ---
