@@ -243,7 +243,7 @@ Previously, Ameba would **raise an error** on unknown YAML attributes in `.ameba
 
 This means typos in config keys will no longer cause an error, but will silently do nothing. Validate your config carefully after upgrading.
 
-### Raise on invalid file path or glob
+### Raise on invalid file path or glob pattern
 
 **PR: [#827](https://github.com/crystal-ameba/ameba/pull/827)**
 
