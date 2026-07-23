@@ -291,7 +291,7 @@ Documentation URLs now include the version. If you link to Ameba documentation, 
 
 **PRs: [#678](https://github.com/crystal-ameba/ameba/pull/678), [#802](https://github.com/crystal-ameba/ameba/pull/802)**
 
-**Ameba 1.7 requires Crystal >= 1.19.0
+**Ameba 1.7 requires Crystal >= 1.19.0**
 
 This is a hard requirement — the compiler will emit an error on older versions.
 
