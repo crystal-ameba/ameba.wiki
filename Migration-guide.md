@@ -278,7 +278,9 @@ Relative source paths are normalized.
 
 ---
 
-## Versioned Rulesets
+## Rule versioning
+
+**PRs: [#471](https://github.com/crystal-ameba/ameba/pull/471), [#752](https://github.com/crystal-ameba/ameba/pull/752), [#767](https://github.com/crystal-ameba/ameba/pull/767)**
 
 To lock Ameba ruleset to a specific version, set the `Version` attribute in your `.ameba.yml` configuration:
 
