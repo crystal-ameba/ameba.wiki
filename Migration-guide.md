@@ -4,7 +4,7 @@
 
 Ameba 1.7 is a major release with significant new features, 37 new rules, infrastructure changes, and several breaking changes. This guide walks through each breaking change and what you need to do to migrate.
 
-**Minimum Crystal version: 1.19.0** — versions 1.19 are no longer supported (see [Crystal Version Requirements](#crystal-version-requirements) below).
+**Minimum Crystal version: 1.19.0**
 
 ---
 
