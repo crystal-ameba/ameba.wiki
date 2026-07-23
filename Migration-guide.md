@@ -8,6 +8,22 @@ Ameba 1.7 is a major release with significant new features, 37 new rules, infras
 
 ---
 
+## Versioned Rules
+
+To lock Ameba ruleset to a specific version, set the `Version` attribute in your `.ameba.yml` configuration:
+
+```yaml
+Version: 1.6.4
+```
+
+Or use the `--up-to-version` flag when running Ameba via CLI:
+
+```bash
+ameba --up-to-version 1.6.4
+```
+
+---
+
 ## Renamed Rules
 
 ### `Documentation/DocumentationAdmonition` → `Documentation/Admonition`
