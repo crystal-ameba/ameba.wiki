@@ -30,3 +30,9 @@
   * [x] Emacs — [ameba.el](https://github.com/crystal-ameba/ameba.el)
   * [x] [Codacy](https://www.codacy.com) — [codacy-ameba](https://github.com/codacy/codacy-ameba)
   * [ ] [pronto](https://github.com/prontolabs/pronto)
+
+# Fine-tuning
+
+## Parallelism
+
+`CRYSTAL_WORKERS` environment variable allows configuring at runtime the number of parallel workers for Ameba (defaults to the number of logical CPU cores). To disable the parallelism altogether, set the value to `1`.
