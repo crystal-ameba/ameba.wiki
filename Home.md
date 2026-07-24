@@ -17,7 +17,7 @@
   * [x] Ameba extensions
   * [ ] ...
 
-## Integrations
+# Integrations
 
   * [x] Language Server — [ameba-ls](https://github.com/crystal-ameba/ameba-ls)
   * [x] Zed — [zed-crystal](https://github.com/crystal-lang-tools/zed-crystal)
@@ -28,5 +28,5 @@
       * [x] via [Syntastic](https://github.com/vim-syntastic/syntastic)
       * [x] via [Ale](https://github.com/w0rp/ale)
   * [x] Emacs — [ameba.el](https://github.com/crystal-ameba/ameba.el)
-  * [x] [Codacy](http://codacy.com) — [codacy-ameba](https://github.com/codacy/codacy-ameba)
+  * [x] [Codacy](https://www.codacy.com) — [codacy-ameba](https://github.com/codacy/codacy-ameba)
   * [ ] [pronto](https://github.com/prontolabs/pronto)
