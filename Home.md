@@ -21,8 +21,8 @@
 
   * [x] Language Server — [ameba-ls](https://github.com/crystal-ameba/ameba-ls)
   * [x] Zed — [zed-crystal](https://github.com/crystal-lang-tools/zed-crystal)
-  * [x] VSCode extension — [vscode-crystal-ameba](https://github.com/crystal-ameba/vscode-crystal-ameba)
-  * [x] SublimeText — [SublimeLinter-contrib-ameba](https://github.com/epergo/SublimeLinter-contrib-ameba)
+  * [x] VS Code — [vscode-crystal-ameba](https://github.com/crystal-ameba/vscode-crystal-ameba)
+  * [x] Sublime Text — [SublimeLinter-contrib-ameba](https://github.com/epergo/SublimeLinter-contrib-ameba)
   * [x] Vim
     * [x] [vim-crystal](https://github.com/rhysd/vim-crystal)
       * [x] via [Syntastic](https://github.com/vim-syntastic/syntastic)
