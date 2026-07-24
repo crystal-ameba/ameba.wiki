@@ -270,7 +270,7 @@ $ ameba --ignore-unmatched-paths typo.cr
 
 **PR: [#588](https://github.com/crystal-ameba/ameba/pull/588)**
 
-Ameba now properly detects the project root directory. Running `ameba` within `/path/to/project` directory will result in the same behavior as running `ameba /path/to/project`.
+Ameba now properly detects the project root directory. Running `ameba` or `ameba .` within `/path/to/project` directory will result in the same behavior as running `ameba /path/to/project`.
 
 **Globs are resolved relative to the project root.** When you pass a path like `ameba /path/to/project`, Ameba finds the nearest `.ameba.yml` file in that project, and uses the directory containing it as the project root.
 
@@ -313,6 +313,12 @@ Documentation URLs now include the version. If you link to Ameba documentation, 
 **Ameba 1.7 requires Crystal >= 1.19.0**
 
 This is a hard requirement — the compiler will emit an error on older versions.
+
+### Removed usage of `preview_mt` compilation flag
+
+**PR: [#866](https://github.com/crystal-ameba/ameba/pull/866)**
+
+No need to pass `--preview-mt` compiler flag to `crystal/shards build`.
 
 ### Skip Auto Compilation (`postinstall` script removed)
 
