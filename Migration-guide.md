@@ -318,7 +318,7 @@ This is a hard requirement — the compiler will emit an error on older versions
 
 **PR: [#866](https://github.com/crystal-ameba/ameba/pull/866)**
 
-No need to pass `--preview-mt` compiler flag to `crystal/shards build`.
+No need to pass `-Dpreview-mt` compiler flag to `crystal/shards build`.
 
 ### Skip Auto Compilation (`postinstall` script removed)
 
