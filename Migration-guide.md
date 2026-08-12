@@ -55,7 +55,7 @@ Lint/DuplicateRequire:
 
 ## Deprecated Rules
 
-### `Performance/AnyInsteadOfEmpty` — Deprecated
+### `Performance/AnyInsteadOfEmpty`
 
 **PR: [#846](https://github.com/crystal-ameba/ameba/pull/846)**
 
@@ -65,7 +65,7 @@ This rule was replaced by `Performance/AnyInsteadOfPresent` and will emit a depr
 
 ## Rules Disabled by Default
 
-### `Documentation/Admonition` — now disabled by default
+### `Documentation/Admonition`
 
 **PR: [#648](https://github.com/crystal-ameba/ameba/pull/648)**
 
@@ -78,7 +78,7 @@ Documentation/Admonition:
   Enabled: true
 ```
 
-### `Lint/Typos` — now disabled by default
+### `Lint/Typos`
 
 **PR: [#721](https://github.com/crystal-ameba/ameba/pull/721)**
 
